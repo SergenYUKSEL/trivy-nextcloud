@@ -1,0 +1,6 @@
+# .trivyignore
+# List CVE IDs to suppress here, one per line.
+# Format: CVE-YYYY-XXXXX [optional expiry date YYYY-MM-DD] [optional comment]
+#
+# Example:
+# CVE-2023-12345 2024-06-01 Accepted risk, mitigation applied at network layer

@@ -1,0 +1,36 @@
+# Trivy configuration file
+# https://trivy.dev/docs/references/configuration/config-file/
+
+# Image scanning settings
+image:
+  # Remove Docker containers after scanning
+  removed-pkgs: true
+
+# Vulnerability settings
+vulnerability:
+  type:
+    - os
+    - library
+
+# Scanner settings
+scanner:
+  - vuln
+  - secret
+  - misconfig
+
+# Output settings
+format: table
+severity:
+  - CRITICAL
+  - HIGH
+  - MEDIUM
+
+# Ignore unfixed vulnerabilities
+ignore-unfixed: false
+
+# Exit code when vulnerabilities are found (used for local runs)
+exit-code: 0
+
+# Cache settings
+cache:
+  dir: /tmp/trivy-cache
